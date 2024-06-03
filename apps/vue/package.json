@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc && vite build",
-    "build-baseless": "vue-tsc && vite build --base=/vue/",
+    "dev": "node init && vite",
+    "build": "node init && vue-tsc && vite build",
+    "build-baseless": "node init && vue-tsc && vite build --base=/vue/",
     "preview": "vite preview"
   },
   "dependencies": {

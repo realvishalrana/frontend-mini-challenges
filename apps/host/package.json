@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "build-baseless": "tsc && vite build --base=/",
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build",
+    "build-baseless": "node init && tsc && vite build --base=/",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "unit:test": "vitest"
